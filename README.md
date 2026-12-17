@@ -1,4 +1,3 @@
-
 # Medical QA with Reinforcement Learning (GRPO) – PubMedQA
 
 **Lab 04 – GenAI ING5 2026/2027**  
@@ -98,7 +97,7 @@ These examples show that a correct prediction does not necessarily mean the reas
 
 - 🤗 **Trained Model:** [Hugging Face Model](https://huggingface.co/khaled-rahma21/qwen2.5-0.5b-pubmedqa-grpo)
 - 💻 **GitHub Repository:** [pubmedqa-grpo](https://github.com/khaled-rahma/pubmedqa-grpo)
-- 🎥 **Demo Video:** To be added.
+- 🎥 **Demo Video (1 min):** [Watch the demo on Google Drive](https://drive.google.com/file/d/1vpr0n8GBN6bWvRWq_DnkruPO-8Z8TQ1R/view?usp=drivesdk)
 - 🌐 **Live Application:** Not available (run locally).
 
 ## How to Run the Web App
@@ -124,6 +123,12 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
+If the `streamlit` command is not recognized (e.g. on Windows), use:
+
+```bash
+python -m streamlit run app.py
+```
+
 Then open the following URL in your browser:
 
 `http://localhost:8501`
@@ -138,11 +143,10 @@ The first run may take longer because the model needs to be downloaded.
 |---|---|
 | `app.py` | Streamlit web application |
 | `requirements.txt` | Python dependencies |
+| `tp4genai.ipynb` | Executed training notebook (reward curves, before/after metrics, experiments log) |
 | `reward_curves.png` | GRPO reward curves for all experiments |
 | `experiments_log.csv` | Hyperparameter experiment log |
 | `README.md` | Project documentation |
-
-The full training notebook, including outputs, is submitted separately.
 
 ## Author
 
