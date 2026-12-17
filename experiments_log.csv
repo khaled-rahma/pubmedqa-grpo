@@ -1,0 +1,7 @@
+run,changed,learning_rate,num_generations,lora_r,beta,max_steps,val_acc
+base,baseline config,2e-05,8,16,0.0,100,0.58
+lr_1e-5,learning_rate=1e-05,1e-05,8,16,0.0,100,0.59
+lr_5e-5,learning_rate=5e-05,5e-05,8,16,0.0,100,0.57
+gen_4,num_generations=4,2e-05,4,16,0.0,100,0.57
+rank_32,lora_r=32,2e-05,8,32,0.0,100,0.58
+beta_0.04,beta=0.04,2e-05,8,16,0.04,100,0.60
